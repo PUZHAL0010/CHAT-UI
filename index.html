@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task 4 - Chat UI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+body{
+  background:#0f0f12;
+  color:white;
+  display:flex;
+  justify-content:center;
+  padding:40px 10px;
+}
+.chat-section{
+  width:100%;
+  max-width:700px;
+}
+.chat-box{
+  background:#0b0b0e;
+  border:1px solid #282832;
+  border-radius:20px;
+  padding:20px;
+  height:450px;
+  display:flex;
+  flex-direction:column;
+}
+.messages{
+  flex:1;
+  overflow-y:auto;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+.msg{
+  max-width:70%;
+  padding:12px 16px;
+  border-radius:16px;
+}
+.user{
+  align-self:flex-end;
+  background:#3b82f6;
+}
+.bot{
+  align-self:flex-start;
+  background:#1f2937;
+}
+.input-area{
+  display:flex;
+  gap:10px;
+  margin-top:15px;
+}
+.input-area input{
+  flex:1;
+  padding:12px;
+  background:#101015;
+  border:1px solid #2f2f38;
+  border-radius:10px;
+  color:white;
+}
+.input-area button{
+  padding:12px 20px;
+  border:none;
+  background:#6366f1;
+  border-radius:10px;
+  color:white;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+<section class="chat-section">
+  <h2 style="margin-bottom:15px;">Chat UI</h2>
+
+  <div class="chat-box">
+    <div class="messages">
+      <div class="msg bot">Hey! How can I help you today? 🙂</div>
+      <div class="msg user">I want to build a SaaS app.</div>
+      <div class="msg bot">Nice! I can guide you step-by-step.</div>
+    </div>
+
+    <div class="input-area">
+      <input type="text" placeholder="Type your message...">
+      <button>Send</button>
+    </div>
+  </div>
+</section>
+</body>
+</html>
